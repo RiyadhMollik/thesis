@@ -1,0 +1,18 @@
+path: /root/thesis
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names:
+  0: Inscribed_Cirle
+  1: Median
+  2: Pedestrian_Crossing
+  3: Road
+
+roboflow:
+  workspace: bangladesh-university-of-engineering-and-technology-e50ow
+  project: my-first-project-0vtpq
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/bangladesh-university-of-engineering-and-technology-e50ow/my-first-project-0vtpq/dataset/3
